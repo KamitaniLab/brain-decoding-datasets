@@ -45,7 +45,7 @@ class GenericObjectDecoding(DatasetBase):
                       'Subject3.mat': 'https://s3-eu-west-1.amazonaws.com/pfigshare-u-files/13663493/Subject3.mat',
                       'Subject4.mat': 'https://s3-eu-west-1.amazonaws.com/pfigshare-u-files/13663496/Subject4.mat',
                       'Subject5.mat': 'https://s3-eu-west-1.amazonaws.com/pfigshare-u-files/13663499/Subject5.mat',
-                      'ImageFeatures.h5': 'http://brainliner.jp/download/1332/downloadDataFile'}
+                      'ImageFeatures.h5': 'https://ndownloader.figshare.com/files/15015971'}
 
     @property
     def _remote_files(self):
